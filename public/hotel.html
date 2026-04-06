@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>prepuu — Hotel-Analyse</title>
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app detail-page">
+    <header class="detail-header">
+      <a href="/" class="back-link">← prepuu</a>
+    </header>
+
+    <section id="loading" class="loading-section">
+      <div class="spinner"></div>
+      <p id="loadingText">Reviews werden gesammelt...</p>
+    </section>
+
+    <section id="results" class="results-section" style="display:none;">
+      <div class="hotel-header" id="hotelHeader"></div>
+      <div class="overview-cards" id="overviewCards"></div>
+      <div class="dimensions-grid" id="dimensionsGrid"></div>
+      <div class="review-highlights" id="reviewHighlights"></div>
+      <div class="source-breakdown" id="sourceBreakdown"></div>
+      <div class="recent-reviews" id="recentReviews"></div>
+    </section>
+
+    <section id="error" class="error-section" style="display:none;">
+      <div class="error-icon">⚠️</div>
+      <h2 id="errorTitle">Fehler beim Laden</h2>
+      <p id="errorText"></p>
+      <a href="/" class="btn-back">Zurück</a>
+    </section>
+
+    <footer class="site-footer">
+      <a href="/impressum.html">Impressum</a> · <a href="/datenschutz.html">Datenschutz</a>
+    </footer>
+  </div>
+  <div id="cookieBanner" class="cookie-banner" style="display:none;">
+    <p>Keine Tracking-Cookies. Nur Hotel-Daten. <a href="/datenschutz.html">Mehr</a></p>
+    <button onclick="acceptCookies()">OK</button>
+  </div>
+  <script src="app.js"></script>
+  <script src="hotel.js"></script>
+  <script src="cookie.js"></script>
+</body>
+</html>

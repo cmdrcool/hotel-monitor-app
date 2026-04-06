@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>prepuu — Prepare Your Journey</title>
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app home-page">
+    <div class="home-center">
+      <div class="brand">
+        <h1 class="brand-name">prepuu</h1>
+        <p class="brand-slogan">Prepare Your Journey.<br>Travel Like You Should.</p>
+      </div>
+
+      <div class="search-box">
+        <input type="text" id="hotelSearch" placeholder="Hotel suchen..." autocomplete="off" autofocus>
+        <button id="searchBtn" onclick="doSearch()">Suchen</button>
+      </div>
+    </div>
+
+    <section id="searchResults" class="search-results" style="display:none;"></section>
+
+    <section id="loading" class="loading-section" style="display:none;">
+      <div class="spinner"></div>
+      <p id="loadingText">Suche läuft...</p>
+    </section>
+
+    <footer class="site-footer">
+      <a href="/impressum.html">Impressum</a> · <a href="/datenschutz.html">Datenschutz</a>
+    </footer>
+  </div>
+  <div id="cookieBanner" class="cookie-banner" style="display:none;">
+    <p>Keine Tracking-Cookies. Nur Hotel-Daten. <a href="/datenschutz.html">Mehr</a></p>
+    <button onclick="acceptCookies()">OK</button>
+  </div>
+  <script src="search.js"></script>
+  <script src="cookie.js"></script>
+</body>
+</html>

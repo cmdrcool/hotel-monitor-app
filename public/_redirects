@@ -1,0 +1,8 @@
+# www -> non-www
+https://www.prepuu.com/* https://prepuu.com/:splat 301!
+http://www.prepuu.com/* https://prepuu.com/:splat 301!
+
+# .io -> .com (canonical)
+https://prepuu.io/* https://prepuu.com/:splat 301!
+https://www.prepuu.io/* https://prepuu.com/:splat 301!
+http://prepuu.io/* https://prepuu.com/:splat 301!

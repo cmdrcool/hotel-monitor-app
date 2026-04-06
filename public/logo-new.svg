@@ -1,0 +1,13 @@
+<svg viewBox="0 0 600 120" xmlns="http://www.w3.org/2000/svg">
+  <!-- Text: pr -->
+  <text x="20" y="85" font-family="system-ui, -apple-system, sans-serif" font-size="72" font-weight="700" fill="black">pr</text>
+  
+  <!-- Arrow/Cursor pointing top-right - clean cursor style -->
+  <g transform="translate(265, 35)">
+    <!-- Arrow shape pointing northeast -->
+    <polygon points="0,50 0,0 40,40 50,30 10,70" fill="black"/>
+  </g>
+  
+  <!-- Text: puu -->
+  <text x="340" y="85" font-family="system-ui, -apple-system, sans-serif" font-size="72" font-weight="700" fill="black">puu</text>
+</svg>
